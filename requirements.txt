@@ -1,6 +1,8 @@
 torch>=2.2
 numpy
-gymnasium[mujoco]>=1.0
+gymnasium[mujoco]==1.2.3
+mujoco==3.2.3
+h5py
 minari>=0.5        # offline D4RL-style datasets (Hopper / HalfCheetah)
 transformers>=4.40 # GPT-2 backbone for DT
 pandas
