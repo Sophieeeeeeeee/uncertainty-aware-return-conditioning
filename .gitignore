@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+.DS_Store
+# large artifacts
+data/
+checkpoints/
+wandb/
+runs/
+*.pt
+*.ckpt
+results/*
+!results/.gitkeep
